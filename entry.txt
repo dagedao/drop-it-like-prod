@@ -1,0 +1,1 @@
+I am pleased to report the DROP DATABASE completed in 0.4 seconds with zero errors. Less pleased to report it was production, there is no backup, and the restore ETA is currently "we are working on it."
